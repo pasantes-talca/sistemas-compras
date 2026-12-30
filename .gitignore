@@ -1,0 +1,34 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Real invoices and other sample documents with business data
+*.pdf
+!**/fixtures/**/*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+
+# Tests: kept locally, not versioned
+tests/
+test_*.py
+conftest.py
+pytest.ini
+settings_test.py
+.pytest_cache/
+frontend/src/test/
+*.test.ts
+*.test.tsx
+
+# Local agent tooling
+.atl/
+
+*.bat
