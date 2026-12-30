@@ -4,6 +4,12 @@
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+credentials*.json
+client_secret*.json
+service-account*.json
+*.sqlite3
 
 # Real invoices and other sample documents with business data
 *.pdf
